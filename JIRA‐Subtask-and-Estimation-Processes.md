@@ -17,9 +17,11 @@ A step-by-step guide:
 > 3. Open the user story/task and click on “Create sub-task.”
 > 4. Provide the sub-task title and open the task to add more details.
 
+<div style="width: 300px; height: 200px; text-align: center; margin: 0 auto; border: 1px solid black;">
+
 ![743c9a05-1474-414b-a652-afd4ab1d61eb](https://github.com/user-attachments/assets/5d6f7406-7b37-4ff9-b058-663e086f6b26)
 
-
+</div>
 
 
 
