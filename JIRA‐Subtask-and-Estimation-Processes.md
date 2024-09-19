@@ -23,5 +23,11 @@ A step-by-step guide:
 
 </div>
 
+The sub-task will be created and associated with the parent issue in JIRA. You can then work on the sub-task separately, assign it to team members, track progress, and update its status as needed.
 
+**Help link**: https://www.tutorialspoint.com/jira/jira_create_subtask.htm
+
+> Sub-tasks must be created under story or a task. Task could be a general task/story.
+> All subtasks are visible on the main screen of the parent issue.
+> Subtasks cannot have a subtask of their own.
 
