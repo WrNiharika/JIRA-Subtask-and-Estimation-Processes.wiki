@@ -17,7 +17,8 @@ A step-by-step guide:
 > 3. Open the user story/task and click on “Create sub-task.”
 > 4. Provide the sub-task title and open the task to add more details.
 
-<img src="![image](https://github.com/user-attachments/assets/f25569b5-91c4-4e42-ba02-9971ffd935bf)" width="400" height="300">
+![743c9a05-1474-414b-a652-afd4ab1d61eb](https://github.com/user-attachments/assets/5d6f7406-7b37-4ff9-b058-663e086f6b26)
+
 
 
 
